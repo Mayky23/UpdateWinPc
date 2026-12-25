@@ -1,5 +1,10 @@
 # 🪟 UpdateWinPc
 
+![License](https://img.shields.io/badge/license-MIT-green)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
+![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
+
 Script en **PowerShell** diseñado para realizar una **actualización, optimización y mantenimiento completo de Windows** de forma automatizada.  
 Pensado para administradores de sistemas, técnicos y usuarios avanzados que quieran mantener su equipo en perfecto estado con un solo comando.
 
@@ -71,3 +76,9 @@ Al finalizar el proceso:
 - Se recomienda reiniciar para aplicar correctamente todas las actualizaciones
 
 ---
+
+---
+
+## Licencia
+
+Distribuido bajo licencia [MIT](LICENSE). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
